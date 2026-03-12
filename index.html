@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Almacation — Upskilling You, For Life</title>
+<meta name="description" content="Almacation teaches students the essential life-skills they don't learn through academics."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ── ANNOUNCEMENT ── -->
+<div class="announcement">
+  🎉 Pilot workshops now open for schools across India!
+  <a href="contact.html">Apply now →</a>
+  <button id="announceDismiss" style="background:none;border:none;color:rgba(255,255,255,.6);margin-left:1rem;font-size:1.1rem;cursor:pointer;line-height:1;" aria-label="Dismiss">×</button>
+</div>
+
+<!-- ── NAV ── -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Almacation</a>
+    <ul class="nav-links">
+      <li><a href="index.html"    data-page="index.html">Home</a></li>
+      <li><a href="about.html"    data-page="about.html">About</a></li>
+      <li><a href="programs.html" data-page="programs.html">Programs</a></li>
+      <li><a href="services.html" data-page="services.html">Services</a></li>
+      <li><a href="resources.html" data-page="resources.html">Resources</a></li>
+      <li><a href="blog.html"     data-page="blog.html">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Pilot</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="mobileNav">
+  <a href="index.html"    data-page="index.html">🏠 Home</a>
+  <a href="about.html"    data-page="about.html">👤 About</a>
+  <a href="programs.html" data-page="programs.html">📚 Programs</a>
+  <a href="services.html" data-page="services.html">⚙️ Services</a>
+  <a href="resources.html" data-page="resources.html">🎉 Resources</a>
+  <a href="blog.html"     data-page="blog.html">✍️ Blog</a>
+  <a href="contact.html" class="btn btn-primary" style="text-align:center;margin-top:.5rem;">Book a Pilot →</a>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-bg-shapes">
+    <div class="hero-grid-pattern"></div>
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+  </div>
+  <div class="hero-content">
+    <!-- Left: text -->
+    <div class="hero-text" style="animation:slideInLeft .8s ease both;">
+      <div class="badge badge-indigo">✨ Life Skills Education Platform</div>
+      <h1 class="hero-title">
+        Upskilling<br/>
+        <span class="gradient-text">Students,</span><br/>
+        For Life.
+      </h1>
+      <p class="hero-desc">
+        We teach students how to communicate clearly, think logically, manage themselves, work with others, understand money and explore careers — through fun, high-energy learning experiences.
+      </p>
+      <div class="hero-btns">
+        <a href="programs.html" class="btn btn-primary btn-lg">Explore Programs</a>
+        <a href="contact.html"  class="btn btn-secondary btn-lg">Book a Pilot →</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num" data-counter data-target="500" data-suffix="+">500+</div>
+          <div class="hero-stat-label">Students Reached</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" data-counter data-target="50" data-suffix="+">50+</div>
+          <div class="hero-stat-label">Schools Partnered</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" data-counter data-target="6">6</div>
+          <div class="hero-stat-label">Skill Pillars</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: visual -->
+    <div class="hero-visual" style="animation:slideInRight .9s ease .15s both;">
+      <!-- Float card 1 -->
+      <div class="hero-card-float hero-card-float-1">
+        <div class="floating-label">
+          <div class="floating-label-icon">🎯</div>
+          <div>
+            <div style="font-size:.72rem;color:var(--text-muted);font-weight:500;">Today's Session</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--text-main);">Public Speaking Skills</div>
+          </div>
+        </div>
+      </div>
+      <!-- Main card -->
+      <div class="hero-card-main">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:1.05rem;color:var(--text-main);">Student Growth Dashboard</div>
+            <div style="font-size:.8rem;color:var(--text-muted);">This week's progress</div>
+          </div>
+          <span class="badge badge-green" style="font-size:.72rem;">↑ 24%</span>
+        </div>
+
+        <!-- Skill bars -->
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Communication</span><span>82%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82%" style="background:linear-gradient(90deg,#4F46E5,#6366F1);"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Confidence</span><span>74%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="74%" style="background:linear-gradient(90deg,#7C3AED,#4F46E5);"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Teamwork</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%" style="background:linear-gradient(90deg,#22D3EE,#3B82F6);"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Financial Awareness</span><span>61%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="61%" style="background:linear-gradient(90deg,#3B82F6,#6366F1);"></div></div>
+        </div>
+
+        <!-- Mini stats row -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1.25rem;border-top:1px solid var(--border);padding-top:1.25rem;">
+          <div style="text-align:center;">
+            <div style="font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;color:var(--indigo);">128</div>
+            <div style="font-size:.7rem;color:var(--text-muted);">Badges Earned</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;color:var(--violet);">14</div>
+            <div style="font-size:.7rem;color:var(--text-muted);">Sessions Done</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;color:#0891B2;">Level 5</div>
+            <div style="font-size:.7rem;color:var(--text-muted);">Current Rank</div>
+          </div>
+        </div>
+      </div>
+      <!-- Float card 2 -->
+      <div class="hero-card-float hero-card-float-2">
+        <div class="floating-label">
+          <div class="floating-label-icon">🏆</div>
+          <div>
+            <div style="font-size:.72rem;color:var(--text-muted);">Achievement Unlocked</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--text-main);">Confident Speaker 🎤</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ STATS STRIP ══════════ -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="reveal">
+        <div class="stat-item-num" data-counter data-target="67" data-suffix="%">67%</div>
+        <div class="stat-item-label">Employers value soft skills</div>
+        <div class="stat-item-sub">over academic qualifications</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-item-num" data-counter data-target="42" data-suffix="%">42%</div>
+        <div class="stat-item-label">Indian graduates are employable</div>
+        <div class="stat-item-sub">due to real-world skill gaps</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-item-num" data-counter data-target="6">6</div>
+        <div class="stat-item-label">Life Skill Pillars</div>
+        <div class="stat-item-sub">taught across all programs</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-item-num" data-counter data-target="100" data-suffix="%">100%</div>
+        <div class="stat-item-label">Schools report improvement</div>
+        <div class="stat-item-sub">in student confidence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="sec" id="about">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;gap:5rem;">
+      <div class="reveal reveal-left">
+        <div class="sec-label">About Almacation</div>
+        <h2 class="sec-title">School builds knowledge.<br/><span class="gradient-text">Almacation builds personality.</span></h2>
+        <div class="divider"></div>
+        <p class="sec-body">
+          Almacation teaches students the essential life-skills they don't learn through academics. Our programs run <strong>alongside regular academics</strong> and help students become more confident, expressive, responsible and future-ready — without adding academic pressure.
+        </p>
+        <p class="sec-body" style="margin-top:1rem;">
+          We combine <strong>experiential learning, pedagogy-driven activities and gamified engagement</strong> to improve student participation, classroom behaviour and personal development.
+        </p>
+        <p class="sec-body" style="margin-top:1rem;">
+          Because education isn't complete without <strong style="color:var(--indigo)">life skills.</strong>
+        </p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;">
+          <a href="about.html"    class="btn btn-primary">Learn More</a>
+          <a href="programs.html" class="btn btn-secondary">View Programs</a>
+        </div>
+      </div>
+
+      <!-- Infographic: Why It Matters -->
+      <div class="reveal reveal-right">
+        <div style="background:var(--grad-hero);border-radius:var(--radius-xl);padding:2rem;border:1px solid var(--border);">
+          <div style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:1rem;margin-bottom:1.25rem;color:var(--text-main);">📊 The Skills Gap in India</div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Communication Skills</span><span style="color:#EF4444">Lacking: 78%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78%" style="background:linear-gradient(90deg,#EF4444,#F97316);"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Emotional Intelligence</span><span style="color:#EF4444">Lacking: 72%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72%" style="background:linear-gradient(90deg,#EF4444,#F97316);"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Financial Literacy</span><span style="color:#EF4444">Lacking: 85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%" style="background:linear-gradient(90deg,#EF4444,#F97316);"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Critical Thinking</span><span style="color:#EF4444">Lacking: 69%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="69%" style="background:linear-gradient(90deg,#EF4444,#F97316);"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Digital Responsibility</span><span style="color:#EF4444">Lacking: 74%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="74%" style="background:linear-gradient(90deg,#EF4444,#F97316);"></div></div>
+          </div>
+
+          <div style="margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border);display:flex;align-items:center;gap:0.75rem;">
+            <div style="width:10px;height:10px;border-radius:50%;background:var(--grad-main);flex-shrink:0;"></div>
+            <div style="font-size:.83rem;color:var(--text-body);line-height:1.5;"><strong style="color:var(--indigo);">Almacation</strong> directly addresses every one of these gaps through our 6-pillar skill system.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ WHAT MAKES US DIFFERENT ══════════ -->
+<section class="sec sec-alt">
+  <div class="container">
+    <div class="sec-center reveal">
+      <div class="sec-label">What Makes Us Different</div>
+      <h2 class="sec-title">Not just lessons — <span class="gradient-text">transformation.</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-card reveal" data-delay="0.05"><div class="diff-icon">🎯</div><h4>Learning by Doing</h4><p>Students grow through activities, practice and real-life application — not lectures.</p></div>
+      <div class="diff-card reveal" data-delay="0.1" ><div class="diff-icon">🚀</div><h4>Skill Challenges</h4><p>Every module includes hands-on tasks that build confidence, expression and decision-making.</p></div>
+      <div class="diff-card reveal" data-delay="0.15"><div class="diff-icon">🎤</div><h4>Every Voice Matters</h4><p>Every student gets stage time, voice time and discussion time — not just the extroverts.</p></div>
+      <div class="diff-card reveal" data-delay="0.2" ><div class="diff-icon">🎮</div><h4>Gamified Learning</h4><p>Points, levels, badges and rewards keep students motivated and excited to learn.</p></div>
+      <div class="diff-card reveal" data-delay="0.25"><div class="diff-icon">✨</div><h4>Personalised Feedback</h4><p>Every child receives support based on their strengths, weaknesses and personal goals.</p></div>
+      <div class="diff-card reveal" data-delay="0.3" ><div class="diff-icon">⚡</div><h4>High Energy Sessions</h4><p>Activities, teamwork and interactive learning that students actually look forward to.</p></div>
+      <div class="diff-card reveal" data-delay="0.35"><div class="diff-icon">🧭</div><h4>Mentor-Style Teaching</h4><p>Instructors guide, engage and connect with students on their level — not preach.</p></div>
+      <div class="diff-card reveal" data-delay="0.4" ><div class="diff-icon">🌱</div><h4>Growth Beyond Class</h4><p>Skills reinforced through home-reflection tasks, habits and behavioural challenges.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SIX PILLARS ══════════ -->
+<section class="sec">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;gap:5rem;">
+      <!-- Left: radial diagram -->
+      <div class="reveal reveal-left">
+        <div style="position:relative;background:var(--grad-hero);border-radius:var(--radius-xl);padding:3rem 2rem;border:1px solid var(--border);">
+          <div style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:1rem;text-align:center;margin-bottom:1.5rem;color:var(--text-main);">🌟 The 6-Pillar Framework</div>
+          <div class="pillar-radial" id="pillarDiagram">
+            <div class="pillar-center">
+              <div style="font-size:1.5rem;">⭐</div>
+              <div style="font-size:.7rem;margin-top:.25rem;">Almacation<br/>Core</div>
+            </div>
+            <div class="pillar-items"></div>
+          </div>
+          <div style="text-align:center;margin-top:1.5rem;">
+            <span class="badge badge-indigo">Hover each pillar to explore</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: text + list -->
+      <div class="reveal reveal-right">
+        <div class="sec-label">What Students Learn</div>
+        <h2 class="sec-title">Six <span class="gradient-text">life-changing</span> skill pillars</h2>
+        <div class="divider"></div>
+        <div style="display:flex;flex-direction:column;gap:.9rem;">
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">💬</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Social Skills & Communication</div><div style="font-size:.82rem;color:var(--text-muted);">Speaking, expression, confidence and connections</div></div>
+          </div>
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">🧭</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Career Skills</div><div style="font-size:.82rem;color:var(--text-muted);">Strengths, interests, clarity and direction</div></div>
+          </div>
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">💰</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Business & Financial Skills</div><div style="font-size:.82rem;color:var(--text-muted);">Money awareness, entrepreneurship and smart habits</div></div>
+          </div>
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">⏱️</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Self-Management Skills</div><div style="font-size:.82rem;color:var(--text-muted);">Emotional control, habits, time and personal growth</div></div>
+          </div>
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">💻</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Digital Skills</div><div style="font-size:.82rem;color:var(--text-muted);">Smart, safe and purposeful tech use</div></div>
+          </div>
+          <div class="card card-glow" style="padding:1rem 1.25rem;display:flex;gap:.9rem;align-items:center;">
+            <div style="font-size:1.4rem;flex-shrink:0;">🧠</div>
+            <div><div style="font-weight:700;font-size:.93rem;">Logical & Analytical Thinking</div><div style="font-size:.82rem;color:var(--text-muted);">Reasoning, problem-solving and decision-making</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.75rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="programs.html" class="btn btn-primary">View Programs</a>
+          <a href="contact.html"  class="btn btn-ghost">Download Brochure</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COMPARISON TABLE ══════════ -->
+<section class="sec sec-alt">
+  <div class="container">
+    <div class="sec-center reveal">
+      <div class="sec-label">Why Choose Almacation</div>
+      <h2 class="sec-title">How we compare to <span class="gradient-text">alternatives</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal" style="overflow-x:auto;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);margin-top:2rem;">
+      <table class="compare-table" style="min-width:600px;">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th style="background:linear-gradient(135deg,#4F46E5,#7C3AED);">Almacation ✨</th>
+            <th style="background:#64748B;">Traditional School</th>
+            <th style="background:#64748B;">Generic Workshops</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Life Skills Focus</td><td class="check-yes">✓ 6 dedicated pillars</td><td class="check-no">✗ Rarely covered</td><td class="check-no">✗ Surface level</td></tr>
+          <tr><td>Gamified Engagement</td><td class="check-yes">✓ Full LMS + badges</td><td class="check-no">✗ None</td><td class="check-no">✗ None</td></tr>
+          <tr><td>Personalised Feedback</td><td class="check-yes">✓ Every student</td><td class="check-no">✗ Limited</td><td class="check-no">✗ Group only</td></tr>
+          <tr><td>NEP-Aligned</td><td class="check-yes">✓ Fully aligned</td><td class="check-yes">✓ Partially</td><td class="check-no">✗ No</td></tr>
+          <tr><td>Curriculum Integration</td><td class="check-yes">✓ Plug & play</td><td class="check-no">✗ N/A</td><td class="check-no">✗ One-off</td></tr>
+          <tr><td>Progress Analytics</td><td class="check-yes">✓ Data dashboard</td><td class="check-no">✗ Exam grades only</td><td class="check-no">✗ None</td></tr>
+          <tr><td>Teacher Training</td><td class="check-yes">✓ Included</td><td class="check-no">✗ Separate cost</td><td class="check-no">✗ Not offered</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TESTIMONIALS (SLIDER) ══════════ -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-center reveal">
+      <div class="sec-label">What Schools Say</div>
+      <h2 class="sec-title">Trusted by educators <span class="gradient-text">across India</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal" data-slider style="max-width:860px;margin:0 auto;">
+      <div class="slider-wrap">
+        <div class="slider-track">
+          <div class="slider-item" style="padding:0.5rem;">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"Almacation has genuinely transformed how students in our school speak and express themselves. Parents keep telling us their children have become more confident at home. The gamified sessions have made learning exciting."</div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">P</div>
+                <div><div class="testimonial-name">Principal Sharma</div><div class="testimonial-role">Delhi Public School, Noida</div></div>
+                <div style="margin-left:auto;display:flex;gap:2px;">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <div class="slider-item" style="padding:0.5rem;">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"We were amazed by how quickly students started participating more in class. The communication workshops changed students who hadn't spoken in class for two years. The teachers love the training too."</div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">R</div>
+                <div><div class="testimonial-name">Rekha Verma</div><div class="testimonial-role">Academic Coordinator, Pune</div></div>
+                <div style="margin-left:auto;display:flex;gap:2px;">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <div class="slider-item" style="padding:0.5rem;">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"What Almacation offers fills a genuine gap that schools can't address alone. The life-skills sessions run smoothly alongside academics and parents can visibly see the change in how their children carry themselves."</div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">A</div>
+                <div><div class="testimonial-name">Anjali Mehta</div><div class="testimonial-role">School Director, Hyderabad</div></div>
+                <div style="margin-left:auto;display:flex;gap:2px;">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots">
+        <button class="slider-dot active"></button>
+        <button class="slider-dot"></button>
+        <button class="slider-dot"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PROGRAMS PREVIEW ══════════ -->
+<section class="sec sec-alt">
+  <div class="container">
+    <div class="sec-center reveal">
+      <div class="sec-label">Programs</div>
+      <h2 class="sec-title">A complete <span class="gradient-text">skills-development</span> system</h2>
+      <div class="divider"></div>
+      <p style="color:var(--text-body);max-width:580px;margin:0 auto 2.5rem;">Built on six core skill areas, delivered through multiple engaging formats — ensuring students don't just learn life-skills but practise them until they become habits.</p>
+    </div>
+    <div class="grid-3 programs-grid reveal">
+      <div class="program-card">
+        <div class="program-num-badge">01</div>
+        <h3>Student Workshops</h3>
+        <p>High-energy, activity-based workshops building real-world skills from communication to financial awareness.</p>
+        <ul><li>Speaking tasks & simulations</li><li>Group challenges & presentations</li><li>Reflection activities</li></ul>
+      </div>
+      <div class="program-card">
+        <div class="program-num-badge">02</div>
+        <h3>Teacher Training</h3>
+        <p>Professional development empowering teachers so the learning culture stays strong beyond workshops.</p>
+        <ul><li>Student motivation techniques</li><li>Classroom communication strategies</li><li>Emotional intelligence training</li></ul>
+      </div>
+      <div class="program-card featured">
+        <div class="program-num-badge">03</div>
+        <h3>LMS & Gamified Tracking</h3>
+        <p>Digital platform for missions, badges, levels and school growth analytics.</p>
+        <ul><li>Points, badges, levels & ranks</li><li>School growth analytics</li><li>Continuous skill reinforcement</li></ul>
+      </div>
+      <div class="program-card">
+        <div class="program-num-badge">04</div>
+        <h3>Glow Up Circles</h3>
+        <p>Small peer-groups led by student leaders encouraging expression and open conversation.</p>
+        <ul><li>Practise communication</li><li>Build healthy self-esteem</li><li>Peer learning environment</li></ul>
+      </div>
+      <div class="program-card">
+        <div class="program-num-badge">05</div>
+        <h3>Curriculum Integration</h3>
+        <p>Structured modules embedded into timetables, life-skills periods and assemblies.</p>
+        <ul><li>Activities & reflection sheets</li><li>Teacher notes & assessments</li><li>Weekly habits & routines</li></ul>
+      </div>
+      <div class="program-card" style="background:var(--grad-hero);border:1px dashed rgba(79,70,229,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1rem;">
+        <div style="font-size:2.5rem;">📚</div>
+        <h3 style="font-size:1rem;">Courses Coming Soon</h3>
+        <p style="font-size:.85rem;color:var(--text-body);">Self-paced online learning modules for students and educators.</p>
+        <a href="contact.html" class="btn btn-ghost btn-sm">Get Notified</a>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+      <a href="programs.html" class="btn btn-primary btn-lg">View All Programs →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOUNDER PREVIEW ══════════ -->
+<section class="sec sec-dark">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;gap:4rem;">
+      <div class="reveal reveal-left">
+        <div class="sec-label" style="color:var(--cyan);">About the Founder</div>
+        <h2 class="sec-title" style="color:var(--white);">Meet <span class="gradient-text-cool">Alma Asif</span></h2>
+        <div class="divider" style="background:linear-gradient(90deg,var(--indigo),var(--cyan));"></div>
+        <p style="color:rgba(255,255,255,.7);font-size:1.05rem;line-height:1.8;margin-bottom:1rem;">
+          Almacation is founded by <strong style="color:var(--white)">Alma Asif</strong> — a Josh Talks speaker, certified soft-skills trainer, international speaker and India Book of Records holder.
+        </p>
+        <p style="color:rgba(255,255,255,.7);font-size:1rem;line-height:1.75;">
+          Driven by the mission to ensure every student builds the confidence and real-world skills that academics alone cannot provide.
+        </p>
+        <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.75rem;">
+          <span class="badge" style="background:rgba(34,211,238,.1);color:var(--cyan);border-color:rgba(34,211,238,.25);">🎤 Josh Talks Speaker</span>
+          <span class="badge" style="background:rgba(34,211,238,.1);color:var(--cyan);border-color:rgba(34,211,238,.25);">🌍 International Speaker</span>
+          <span class="badge" style="background:rgba(34,211,238,.1);color:var(--cyan);border-color:rgba(34,211,238,.25);">📖 India Book of Records</span>
+        </div>
+        <div style="margin-top:2rem;">
+          <a href="about.html" class="btn btn-white">Read Her Story →</a>
+        </div>
+      </div>
+      <div class="reveal reveal-right">
+        <!-- Infographic: Impact snapshot -->
+        <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-xl);padding:2rem;">
+          <div style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:1rem;color:var(--white);margin-bottom:1.5rem;">🌟 Alma's Impact at a Glance</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div style="background:rgba(79,70,229,.2);border-radius:var(--radius-md);padding:1.25rem;text-align:center;">
+              <div style="font-family:'Clash Display',sans-serif;font-size:2rem;font-weight:700;color:var(--cyan);" data-counter data-target="500" data-suffix="+">500+</div>
+              <div style="color:rgba(255,255,255,.6);font-size:.8rem;">Students Trained</div>
+            </div>
+            <div style="background:rgba(124,58,237,.2);border-radius:var(--radius-md);padding:1.25rem;text-align:center;">
+              <div style="font-family:'Clash Display',sans-serif;font-size:2rem;font-weight:700;color:var(--cyan);" data-counter data-target="10" data-suffix="+">10+</div>
+              <div style="color:rgba(255,255,255,.6);font-size:.8rem;">Years Experience</div>
+            </div>
+            <div style="background:rgba(34,211,238,.1);border-radius:var(--radius-md);padding:1.25rem;text-align:center;">
+              <div style="font-family:'Clash Display',sans-serif;font-size:2rem;font-weight:700;color:var(--cyan);" data-counter data-target="50" data-suffix="+">50+</div>
+              <div style="color:rgba(255,255,255,.6);font-size:.8rem;">Schools Reached</div>
+            </div>
+            <div style="background:rgba(59,130,246,.15);border-radius:var(--radius-md);padding:1.25rem;text-align:center;">
+              <div style="font-family:'Clash Display',sans-serif;font-size:2rem;font-weight:700;color:var(--cyan);">1</div>
+              <div style="color:rgba(255,255,255,.6);font-size:.8rem;">India Book Record</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FLOW PROCESS ══════════ -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-center reveal">
+      <div class="sec-label">How It Works</div>
+      <h2 class="sec-title">From call to <span class="gradient-text">transformation</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal" style="overflow-x:auto;padding-bottom:1rem;">
+      <div class="flow-steps" style="min-width:640px;gap:0;">
+        <div class="flow-step"><div class="flow-dot">📞</div><p>Consultation Call</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">📋</div><p>Program Customisation</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">👩‍🏫</div><p>Teacher Onboarding</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">🎤</div><p>Workshops Begin</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">🎮</div><p>LMS Launch</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">📈</div><p>Progress Tracking</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><div class="flow-dot">🏆</div><p>Showcase Day</p></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+      <a href="contact.html" class="btn btn-primary btn-lg">Start Your Journey →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA STRIP ══════════ -->
+<section class="sec-sm">
+  <div class="container">
+    <div class="cta-strip reveal">
+      <div class="badge badge-cyan" style="margin-bottom:1rem;background:rgba(255,255,255,.15);color:var(--white);border-color:rgba(255,255,255,.3);">Limited Pilot Spots Available</div>
+      <h2>Ready to build <span style="color:var(--cyan);">confident students?</span></h2>
+      <p>Join schools across India transforming students into future-ready individuals. Workshops, training and full program setup — all handled by us.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-white btn-lg">Book a Pilot Workshop</a>
+        <a href="programs.html" class="btn btn-lg" style="background:rgba(255,255,255,.15);color:var(--white);border:1.5px solid rgba(255,255,255,.3);">View Programs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Almacation</div>
+        <p>Upskilling students for life — through communication, confidence, financial literacy, digital skills and logical thinking. India's premier life-skills education platform for schools.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">💼</a>
+          <a href="#" class="social-btn" aria-label="YouTube">▶️</a>
+          <a href="#" class="social-btn" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Programs</h5>
+        <ul>
+          <li><a href="programs.html">Student Workshops</a></li>
+          <li><a href="programs.html">Teacher Training</a></li>
+          <li><a href="programs.html">LMS Platform</a></li>
+          <li><a href="programs.html">Glow Up Circles</a></li>
+          <li><a href="programs.html">Curriculum Integration</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:team@almacation.com">✉️ team@almacation.com</a></li>
+          <li><a href="#">📸 @almacation</a></li>
+          <li><a href="contact.html">📍 India (Online & Offline)</a></li>
+          <li><a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:.5rem;">Book a Pilot</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Almacation. All rights reserved. | India</span>
+      <span>Made with ❤️ for India's students</span>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

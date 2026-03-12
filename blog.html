@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Blog — Almacation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav id="nav"><div class="nav-inner"><a href="index.html" class="nav-logo">Almacation</a><ul class="nav-links"><li><a href="index.html" data-page="index.html">Home</a></li><li><a href="about.html" data-page="about.html">About</a></li><li><a href="programs.html" data-page="programs.html">Programs</a></li><li><a href="services.html" data-page="services.html">Services</a></li><li><a href="resources.html" data-page="resources.html">Resources</a></li><li><a href="blog.html" data-page="blog.html">Blog</a></li></ul><div class="nav-actions"><a href="contact.html" class="btn btn-primary btn-sm">Book a Pilot</a><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+<div class="nav-mobile" id="mobileNav"><a href="index.html">🏠 Home</a><a href="about.html">👤 About</a><a href="programs.html">📚 Programs</a><a href="services.html">⚙️ Services</a><a href="resources.html">🎉 Resources</a><a href="blog.html">✍️ Blog</a><a href="contact.html" class="btn btn-primary" style="text-align:center;margin-top:.5rem;">Book a Pilot →</a></div>
+
+<section class="page-hero">
+  <div class="hero-blob hero-blob-1" style="opacity:.15;"></div><div class="hero-blob hero-blob-2" style="opacity:.1;"></div><div class="hero-grid-pattern"></div>
+  <div class="page-hero-content container">
+    <div class="badge badge-indigo" style="margin-bottom:1rem;">✍️ Insights</div>
+    <h1>Blog & <span class="gradient-text">Insights</span></h1>
+    <p>Helping students, parents and educators understand the psychology of communication, confidence and life-skills — and how to build them in real life.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="container">
+
+    <!-- Filter tabs -->
+    <div class="tab-bar reveal" style="margin-bottom:2.5rem;" data-tabs>
+      <div style="display:flex;gap:.35rem;flex-wrap:wrap;border-bottom:2px solid var(--border);padding-bottom:0;margin-bottom:0;">
+        <button class="tab-btn active" onclick="filterBlog('all')">All Posts</button>
+        <button class="tab-btn" onclick="filterBlog('communication')">Communication</button>
+        <button class="tab-btn" onclick="filterBlog('confidence')">Confidence</button>
+        <button class="tab-btn" onclick="filterBlog('emotional')">Emotional Wellness</button>
+        <button class="tab-btn" onclick="filterBlog('school')">School Culture</button>
+        <button class="tab-btn" onclick="filterBlog('development')">Student Development</button>
+      </div>
+    </div>
+
+    <!-- Featured post -->
+    <div class="reveal" style="margin-bottom:2.5rem;">
+      <div class="card" style="padding:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;border-radius:var(--radius-xl);">
+        <div style="background:linear-gradient(135deg,#EEF2FF,#F3E8FF,#ECFEFF);display:flex;align-items:center;justify-content:center;font-size:5rem;min-height:240px;position:relative;overflow:hidden;">
+          🎤
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(79,70,229,.08),rgba(124,58,237,.05));"></div>
+        </div>
+        <div style="padding:2.5rem;">
+          <div style="display:flex;gap:.5rem;margin-bottom:1rem;">
+            <span class="badge badge-indigo">Featured</span>
+            <span class="tag">Communication</span>
+          </div>
+          <h2 style="font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;line-height:1.35;margin-bottom:.75rem;">Why Public Speaking Is the Most Important Skill in 2025</h2>
+          <p style="font-size:.9rem;color:var(--text-body);line-height:1.7;margin-bottom:1.25rem;">In a world run by attention, the ability to speak clearly and confidently has never mattered more for students entering an AI-powered, highly competitive world.</p>
+          <div class="blog-meta"><span>📅 Jan 2025</span><span>·</span><span>5 min read</span></div>
+          <a href="#" class="btn btn-primary btn-sm" style="margin-top:1.25rem;">Read Article →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog grid -->
+    <div id="blogGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+      <div class="blog-card reveal" data-category="confidence">
+        <div class="blog-card-img">💪<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Confidence & Mindset</div>
+          <h3>How to Build Confidence Without Pretending to Be Someone You're Not</h3>
+          <p>Real confidence is built through action, not affirmations. Here's a practical approach that actually works for students.</p>
+          <div class="blog-meta"><span>📅 Dec 2024</span><span>·</span><span>4 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="emotional">
+        <div class="blog-card-img">❤️‍🔥<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Emotional Wellness</div>
+          <h3>Teaching Students Emotional Intelligence Before It's Too Late</h3>
+          <p>EQ determines success more than IQ — yet schools rarely teach it. Here's why it matters and what to do about it.</p>
+          <div class="blog-meta"><span>📅 Nov 2024</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="school">
+        <div class="blog-card-img">🏫<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">School Growth Culture</div>
+          <h3>How Schools Can Build a Culture of Participation and Expression</h3>
+          <p>A confident school culture doesn't happen by accident. These are the habits and systems that create it over time.</p>
+          <div class="blog-meta"><span>📅 Oct 2024</span><span>·</span><span>5 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="development">
+        <div class="blog-card-img">🌟<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Student Development</div>
+          <h3>The 6 Skills Every Student Needs Before Entering the Real World</h3>
+          <p>Academic scores open doors — but life skills keep them open. Here are the six non-negotiables every student needs.</p>
+          <div class="blog-meta"><span>📅 Sep 2024</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="development">
+        <div class="blog-card-img">🦋<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Success Stories</div>
+          <h3>From Shy to Spotlight: How Life Skills Change Student Trajectories</h3>
+          <p>Real stories of students who discovered their voice through structured life-skills education programs across India.</p>
+          <div class="blog-meta"><span>📅 Aug 2024</span><span>·</span><span>4 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="communication">
+        <div class="blog-card-img">🗣️<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Communication</div>
+          <h3>Why Most Students Are Scared to Speak — And What Schools Can Do</h3>
+          <p>Stage fright is more common than you think. Understanding the root cause is the first step to solving it for good.</p>
+          <div class="blog-meta"><span>📅 Jul 2024</span><span>·</span><span>5 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="confidence">
+        <div class="blog-card-img">🧭<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Career Skills</div>
+          <h3>How to Help Students Discover Their Strengths Before Choosing a Career</h3>
+          <p>Most students pick careers based on parental advice or peer pressure. Here's a better framework for self-discovery.</p>
+          <div class="blog-meta"><span>📅 Jun 2024</span><span>·</span><span>5 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="emotional">
+        <div class="blog-card-img">💰<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">Financial Literacy</div>
+          <h3>Why Schools Should Teach Money Before Students Graduate</h3>
+          <p>Financial literacy is the life skill nobody teaches. Here's why starting young makes all the difference for students' futures.</p>
+          <div class="blog-meta"><span>📅 May 2024</span><span>·</span><span>4 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-category="school">
+        <div class="blog-card-img">🎮<div class="blog-card-img-bar"></div></div>
+        <div class="blog-card-body">
+          <div class="tag blog-tag">School Culture</div>
+          <h3>Gamification in Education: Why Points and Badges Actually Work</h3>
+          <p>The science behind why game mechanics drive student engagement — and how to use them ethically and effectively.</p>
+          <div class="blog-meta"><span>📅 Apr 2024</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div style="margin-top:4rem;" class="reveal">
+      <div class="cta-strip">
+        <div class="badge" style="background:rgba(255,255,255,.15);color:var(--white);border-color:rgba(255,255,255,.3);margin-bottom:1rem;">📩 Newsletter</div>
+        <h2>Get insights delivered to <span style="color:var(--cyan)">your inbox</span></h2>
+        <p>Join educators and school leaders getting weekly insights on building confident, future-ready students.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto;">
+          <input type="email" placeholder="Your email address" style="flex:1;min-width:200px;padding:.85rem 1.1rem;border-radius:var(--radius-full);border:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:.93rem;outline:none;"/>
+          <button class="btn btn-white">Subscribe →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-grid"><div class="footer-brand"><div class="footer-logo">Almacation</div><p>Upskilling students for life.</p><div class="social-links"><a href="#" class="social-btn">📸</a><a href="#" class="social-btn">💼</a><a href="#" class="social-btn">▶️</a></div></div><div class="footer-col"><h5>Navigate</h5><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="programs.html">Programs</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li></ul></div><div class="footer-col"><h5>Categories</h5><ul><li><a href="#">Communication</a></li><li><a href="#">Confidence</a></li><li><a href="#">Emotional Wellness</a></li><li><a href="#">School Culture</a></li><li><a href="#">Success Stories</a></li></ul></div><div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:team@almacation.com">✉️ team@almacation.com</a></li><li><a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:.5rem;">Book a Pilot</a></li></ul></div></div><div class="footer-bottom"><span>© 2025 Almacation.</span><span>Made with ❤️ for India's students</span></div></div></footer>
+<button id="scrollTop">↑</button>
+<script src="script.js"></script>
+<script>
+function filterBlog(cat) {
+  const cards = document.querySelectorAll('#blogGrid .blog-card');
+  cards.forEach(c => {
+    const show = cat === 'all' || c.dataset.category === cat;
+    c.style.display = show ? 'block' : 'none';
+  });
+  // update active tab
+  document.querySelectorAll('.tab-btn').forEach((b,i) => {
+    b.classList.toggle('active', b.textContent.toLowerCase().includes(cat) || (cat==='all' && i===0));
+  });
+}
+</script>
+</body>
+</html>
